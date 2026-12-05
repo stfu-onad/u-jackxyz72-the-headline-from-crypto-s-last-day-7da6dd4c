@@ -1,0 +1,1 @@
+{"description":"The Headline From Crypto's Last Day — a deterministic program that writes one original newspaper headline to entry.txt.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
